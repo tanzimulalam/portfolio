@@ -22,7 +22,11 @@
       // https://username.github.io/repo-name/one/two?a=b&c=d#qwe becomes
       // https://username.github.io/repo-name/?/one/two&a=b~and~c=d#qwe
       // Otherwise, leave pathSegmentsToKeep as 0.
-      var pathSegmentsToKeep = 0;
+      // 0 on the custom domain, where the app sits at the root. 1 when it is
+      // served from /portfolio, where the first segment is the repo directory
+      // and has to survive the redirect.
+      var pathSegmentsToKeep =
+        window.location.pathname.split("/")[1] === "portfolio" ? 1 : 0;
 
       var l = window.location;
       l.replace(
