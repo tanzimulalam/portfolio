@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Layout from "../components/Layout";
+import { asset } from "../basePath";
 import {
   Disclosure,
   Feed,
@@ -33,9 +34,9 @@ export default function Home() {
         <picture className="sg-hero-media">
           <source
             media="(prefers-reduced-motion: reduce)"
-            srcSet="/media/hero-quad-poster.jpg"
+            srcSet={asset("/media/hero-quad-poster.jpg")}
           />
-          <img src="/media/hero-quad.webp" alt="" decoding="async" />
+          <img src={asset("/media/hero-quad.webp")} alt="" decoding="async" />
         </picture>
 
         <div className="sg-hero-inner sg-wrap">
@@ -68,7 +69,7 @@ export default function Home() {
             <div className="sg-hero-id">
               <img
                 className="sg-hero-photo"
-                src={academicProfile.headshotUrl}
+                src={asset(academicProfile.headshotUrl)}
                 alt=""
                 width={58}
                 height={58}

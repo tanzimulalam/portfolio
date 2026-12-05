@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Layout from "../components/Layout";
+import { asset } from "../basePath";
 import { PageHead, Reveal, SectionHead } from "../components/Bits";
 import {
   academicProfile,
@@ -39,7 +40,7 @@ export default function About() {
           <div className="sg-bio-grid">
             <Reveal className="sg-portrait">
               <img
-                src={academicProfile.headshotUrl}
+                src={asset(academicProfile.headshotUrl)}
                 alt="Tanzimul Alam Fahim"
                 width={260}
                 height={325}

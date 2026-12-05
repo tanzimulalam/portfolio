@@ -16,8 +16,9 @@ const seo = {
   og: {
     title: "Tanzimul Alam Fahim | Doctoral Researcher, Agentic AI",
     type: "website",
-    url: "https://www.tanzimulalam.com/",
-    image: "https://www.tanzimulalam.com/media/social-card-dark.png",
+    url: "https://tanzimulalam.github.io/portfolio/",
+    image:
+      "https://tanzimulalam.github.io/portfolio/media/social-card-dark.png",
   },
 };
 

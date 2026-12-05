@@ -1,6 +1,7 @@
 import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Redirect, Route, Switch } from "react-router-dom";
 import Home from "../site/pages/Home";
+import { BASE_PATH } from "../site/basePath";
 
 // Home ships in the main bundle; everything else is split.
 const Research = lazy(() => import("../site/pages/Research"));
@@ -8,22 +9,6 @@ const Work = lazy(() => import("../site/pages/Work"));
 const About = lazy(() => import("../site/pages/About"));
 const Contact = lazy(() => import("../site/pages/Contact"));
 const NotFound = lazy(() => import("../site/pages/NotFound"));
-
-/**
- * The site normally serves from the apex domain, where routes sit at the root.
- * The github.io fallback serves it from /portfolio, and a router rooted at "/"
- * matches nothing there and falls through to the 404 page.
- *
- * Keyed on the path rather than the hostname so the subpath case is reachable
- * from any origin, including a local server, and can therefore be tested.
- */
-const REPO_BASE = "/portfolio";
-
-const BASENAME =
-  window.location.pathname === REPO_BASE ||
-  window.location.pathname.startsWith(REPO_BASE + "/")
-    ? REPO_BASE
-    : "/";
 
 function PageLoading() {
   return (
@@ -46,7 +31,7 @@ function PageLoading() {
 
 export default function Main() {
   return (
-    <BrowserRouter basename={BASENAME}>
+    <BrowserRouter basename={BASE_PATH || "/"}>
       <Suspense fallback={<PageLoading />}>
         <Switch>
           <Route path="/" exact component={Home} />
