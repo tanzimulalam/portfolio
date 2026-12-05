@@ -793,6 +793,46 @@ const certifications = {
       color_code: "#FF660099",
     },
     {
+      title: "Part 107 Remote Pilot",
+      subtitle: "- FAA",
+      logo_path: "",
+      certificate_link: "",
+      alt_name: "FAA",
+      color_code: "#0C7A5999",
+    },
+    {
+      title: "Security+",
+      subtitle: "- CompTIA",
+      logo_path: "",
+      certificate_link: "",
+      alt_name: "CompTIA",
+      color_code: "#C8202E99",
+    },
+    {
+      title: "Graduate Teaching Assistant Training",
+      subtitle: "- Middle Tennessee State University",
+      logo_path: "",
+      certificate_link: "",
+      alt_name: "MTSU",
+      color_code: "#0066CC99",
+    },
+    {
+      title: "QPR Suicide Prevention Gatekeeper Training",
+      subtitle: "- QPR Institute",
+      logo_path: "",
+      certificate_link: "",
+      alt_name: "QPR Institute",
+      color_code: "#5B4B8A99",
+    },
+    {
+      title: "Certified Peer Educator",
+      subtitle: "- NASPA",
+      logo_path: "",
+      certificate_link: "",
+      alt_name: "NASPA",
+      color_code: "#1F6F8B99",
+    },
+    {
       title: "The Recreational UAS Safety Test (TRUST)",
       subtitle: "- FAA",
       logo_path: "",
@@ -839,11 +879,22 @@ const experience = {
           company: "Data Group USA",
           company_url: "",
           logo_path: "",
-          duration: "May 2026 – Jul 2026",
-          location: "Washington DC-Baltimore Area",
+          duration: "May 2026 – Aug 2026",
+          location: "Alexandria, VA",
           description:
             "Taught fast-paced cybersecurity bootcamp sessions for career changers, covering vulnerability management, threat intelligence, and risk assessment. Built real-world scenarios to connect theory to practice, provided one-on-one coaching, and prepared students for security analyst and SOC analyst roles.",
           color: "#0066CC",
+        },
+        {
+          title: "Cybersecurity Analyst",
+          company: "Vanguard",
+          company_url: "https://corporate.vanguard.com/",
+          logo_path: "",
+          duration: "Oct 2025 – May 2026",
+          location: "Charlotte, NC",
+          description:
+            "Threat monitoring, log and telemetry analysis, and Python automation to cut manual triage and keep detection consistent. Supported security operations and the evidence workflows behind NIST CSF, PCI and SOC 2 requirements.",
+          color: "#96151D",
         },
         {
           title: "Security Operations Center (SOC) Analyst",
@@ -852,7 +903,7 @@ const experience = {
           company_url: "https://www.uncp.edu/",
           logo_path:
             "https://upload.wikimedia.org/wikipedia/en/f/ff/University_of_North_Carolina_at_Pembroke_seal.svg",
-          duration: "Mar 2024 – Aug 2025",
+          duration: "Jan 2024 – Sep 2025",
           location: "Pembroke, NC",
           description:
             "Investigated alerts and ran vulnerability assessments in Splunk, Microsoft Defender, Cisco AMP, Umbrella, and PhishER. Wrote Python scripts and applied machine learning based anomaly detection to automate threat identification, reducing incident response time by 30 percent.",
@@ -954,6 +1005,30 @@ const experience = {
           color: "#003366",
         },
         {
+          title: "Chairman, Maynor Honors College Student Council",
+          company: "UNCP",
+          company_url: "https://www.uncp.edu/",
+          logo_path:
+            "https://upload.wikimedia.org/wikipedia/en/f/ff/University_of_North_Carolina_at_Pembroke_seal.svg",
+          duration: "2024 – 2025",
+          location: "Pembroke, NC",
+          description:
+            "Chaired the Honors College student council, representing honors students and running its programme of work.",
+          color: "#003366",
+        },
+        {
+          title: "Peer Academic Leader (PAL)",
+          company: "UNCP",
+          company_url: "https://www.uncp.edu/",
+          logo_path:
+            "https://upload.wikimedia.org/wikipedia/en/f/ff/University_of_North_Carolina_at_Pembroke_seal.svg",
+          duration: "",
+          location: "Pembroke, NC",
+          description:
+            "Supported students academically as a peer leader, alongside serving as an Orientation Leader for New Student Orientation in 2023.",
+          color: "#003366",
+        },
+        {
           title: "Organizer, UNCP Monthly Programming Contest",
           company: "UNCP",
           company_url: "https://www.uncp.edu/",
@@ -1033,37 +1108,202 @@ const projectsHeader = {
  */
 const papers = [
   {
+    id: "brainfusenet",
+    title:
+      "BrainFuseNet: Attention-Enhanced Deep Fusion for Interpretable and Generalized Brain Tumor MRI Classification",
+    authors: ["TA Fahim", "MS Uddin", "AD Nath", "S Mondal", "SH Sumon"],
+    venue: "IEEE SIST 2026",
+    category: "Smart Information Systems and Technologies, Astana",
+    date: "2026-07-01T00:00:00Z",
+    status: "Published",
+    ref: "10.1109/SIST61674.2026.11596217",
+    url: "https://ieeexplore.ieee.org/document/11596217",
+    summary:
+      "Brain tumour classification from MRI, built for the parts the leaderboard does not measure: robustness, interpretability and external testing. An attention-enhanced fusion model, assessed beyond the single public dataset it was trained on.",
+  },
+  {
+    id: "quantum-inspired-ids",
+    title:
+      "Quantum-Inspired Convolution with Diffusion-Based Minority Augmentation for Network Intrusion Detection",
+    authors: ["TA Fahim", "MA Hossain"],
+    venue: "IEEE ICCIT 2026",
+    category: "28th Intl. Conf. on Computer and Information Technology",
+    date: "2026-12-01T00:00:00Z",
+    status: "Published",
+    summary:
+      "Intrusion detection falls over on the attacks you see least. A quantum-inspired convolution paired with diffusion-based augmentation of the minority classes, aimed squarely at that imbalance.",
+  },
+  {
     id: "sentinel-aoii",
     title:
       "Distributed Quantum-Assisted Robust AoII Minimization in Satellite-Ground Integrated Edge Networks",
     authors: ["MA Hossain", "TA Fahim", "W Liu", "N Ansari"],
     venue: "arXiv preprint",
-    category: "cs.NI",
+    category: "cs.NI · under review, IEEE Transactions",
     date: "2026-10-05T00:00:00Z",
+    status: "Preprint",
     ref: "arXiv:2610.05651",
     url: "https://arxiv.org/abs/2610.05651",
     summary:
       "Keeping an edge node's picture of a monitored process correct, not merely recent, when the only link available runs through satellites that hand over and fade. We minimise age of incorrect information across the network and solve the scheduling problem on a hybrid quantum-classical stack, with a certified worst-case bound on every schedule.",
   },
   {
-    id: "brainfusenet",
+    id: "coherence-by-construction",
     title:
-      "BrainFuseNet: Attention-Enhanced Deep Fusion for Interpretable and Generalized Brain Tumor MRI Classification",
-    authors: [
-      "TA Fahim",
-      "MS Uddin",
-      "AD Nath",
-      "S Mondal",
-      "S Mia",
-      "SH Sumon",
-    ],
-    venue: "IEEE SIST 2026",
-    category: "Smart Information Systems and Technologies",
-    date: "2026-07-01T00:00:00Z",
-    ref: "10.1109/SIST61674.2026.11596217",
-    url: "https://ieeexplore.ieee.org/document/11596217",
+      "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
+    authors: ["TA Fahim", "MA Hossain"],
+    venue: "IEEE Transactions",
+    category: "Under review",
+    date: "2026-09-01T00:00:00Z",
+    status: "Under review",
     summary:
-      "Brain tumour classification from MRI, built for the parts the leaderboard does not measure: robustness, interpretability and external testing. An attention-enhanced fusion model, assessed beyond the single public dataset it was trained on.",
+      "What can and cannot be checked about a generated threat-intelligence graph. Builds coherence in during synthesis, then asks where validation runs out of road.",
+  },
+  {
+    id: "sakura-framework",
+    title:
+      "SAKURA: A Framework for Generating STIX 2.1-Compliant Synthetic Cyber Threat Intelligence Knowledge Graphs with Quality Validation",
+    authors: ["TA Fahim", "MA Hossain"],
+    venue: "Manuscript",
+    category: "Under review",
+    date: "2026-08-01T00:00:00Z",
+    status: "Under review",
+    summary:
+      "The framework behind the 100,000-node graphs: STIX 2.1-compliant synthetic threat intelligence, with the validation pipeline that decides which generated relationships are worth believing.",
+  },
+  {
+    id: "instructions-to-flight",
+    title:
+      "From Instructions to Flight: How Much Harm Gets Through When LLMs Pilot Drones",
+    authors: ["S Milu", "TA Fahim", "MA Hossain"],
+    venue: "Manuscript",
+    category: "Under review",
+    date: "2026-07-15T00:00:00Z",
+    status: "Under review",
+    summary:
+      "An agent that flies is an agent whose mistakes have physical consequences. We measure how much harmful instruction actually survives the path from prompt to flight command.",
+  },
+  {
+    id: "passive-sdr-groundstation",
+    title:
+      "A Passive Software-Radio Ground Station for 433MHz UAV Telemetry by Bandpass Undersampling",
+    authors: ["MS Shanto", "TA Fahim", "MA Hossain"],
+    venue: "Manuscript",
+    category: "Under review",
+    date: "2026-07-01T00:00:00Z",
+    status: "Under review",
+    summary:
+      "Reading 433MHz UAV telemetry off the air with a passive software-defined receiver, using bandpass undersampling to keep the front end cheap.",
+  },
+];
+
+/** Programme committees, review work and editorial service. */
+const service = [
+  {
+    role: "Reviewer",
+    venue: "5th Workshop on Deployable AI, in conjunction with AAAI",
+    year: "2027",
+  },
+  { role: "Sub-reviewer", venue: "AAAI", year: "2027" },
+  {
+    role: "Technical Program Committee",
+    venue: "IEEE CICN, Computational Intelligence and Communication Networks",
+    year: "2027",
+  },
+  {
+    role: "Technical Program Committee",
+    venue: "16th IEEE CSNT, Communication Systems and Network Technologies",
+    year: "2027",
+  },
+  {
+    role: "Reviewer",
+    venue: "22nd IEEE MSN, Mobility, Sensing and Networking",
+    year: "2026",
+  },
+  {
+    role: "Technical Review Committee",
+    venue: "IEEE CICN, Computational Intelligence and Communication Networks",
+    year: "2026",
+  },
+];
+
+/** Professional bodies. */
+const memberships = [
+  {
+    name: "Institute of Electrical and Electronics Engineers (IEEE)",
+    grade: "Student Member",
+  },
+  {
+    name: "Institution of Mechanical Engineers (IMechE)",
+    grade: "Student Affiliate Member",
+  },
+  {
+    name: "Society for Collegiate Leadership & Achievement (SCLA)",
+    grade: "Inducted Member",
+  },
+];
+
+/** Competition results, newest first. */
+const competitions = [
+  {
+    result: "1st place",
+    event: "IBM Qiskit Fall Fest",
+    year: "2026",
+    where: "",
+  },
+  {
+    result: "Champion",
+    event: "Interstate Quantum Hackathon",
+    year: "2026",
+    where: "Murfreesboro, TN",
+  },
+  {
+    result: "Participant",
+    event: "HackUNCP",
+    year: "2026",
+    where: "Pembroke, NC",
+  },
+  {
+    result: "Participant",
+    event: "HackPrinceton",
+    year: "2025",
+    where: "Princeton University",
+  },
+  {
+    result: "Participant",
+    event: "HackNC State",
+    year: "2024",
+    where: "NC State University",
+  },
+  {
+    result: "Participant",
+    event: "HackNC",
+    year: "2023",
+    where: "UNC Chapel Hill",
+  },
+  {
+    result: "Participant",
+    event: "HackHarvard",
+    year: "2023",
+    where: "Harvard University",
+  },
+  {
+    result: "4th place, Perseverance Award",
+    event: "European Robotics League",
+    year: "2022",
+    where: "Poznań, Poland",
+  },
+  {
+    result: "4th place",
+    event: "University Rover Challenge",
+    year: "2021",
+    where: "Utah, USA",
+  },
+  {
+    result: "Top 100 App Award",
+    event: "Mujib 100 Idea Contest",
+    year: "2021",
+    where: "Dhaka, Bangladesh",
   },
 ];
 
@@ -1324,6 +1564,9 @@ export {
   experience,
   projectsHeader,
   papers,
+  service,
+  memberships,
+  competitions,
   authorSelf,
   publicationsHeader,
   publications,

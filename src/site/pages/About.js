@@ -6,6 +6,8 @@ import {
   academicProfile,
   achievements,
   certifications,
+  competitions,
+  memberships,
   degrees,
   experience,
 } from "../../portfolio.js";
@@ -177,14 +179,53 @@ export default function About() {
         id="certifications"
       >
         <div className="sg-wrap">
-          <SectionHead index="04" id="certs-h" title="Certifications" />
+          <SectionHead
+            index="04"
+            id="certs-h"
+            title="Certifications & memberships"
+          />
           <Reveal as="ul" className="sg-interests">
             {certifications.certifications.map((c) => (
               <li className="sg-interest" key={c.title}>
                 {c.title} <span style={{ opacity: 0.55 }}>{c.subtitle}</span>
               </li>
             ))}
+            {memberships.map((m) => (
+              <li className="sg-interest" key={m.name}>
+                {m.name} <span style={{ opacity: 0.55 }}>- {m.grade}</span>
+              </li>
+            ))}
           </Reveal>
+        </div>
+      </section>
+
+      {/* ------------------------------------------------ competitions */}
+      <section
+        className="sg-section sg-section--tight"
+        aria-labelledby="competitions"
+        id="competitions"
+      >
+        <div className="sg-wrap">
+          <SectionHead
+            index="05"
+            id="competitions-h"
+            title="Competitions"
+            lead="Hackathons and robotics contests, newest first."
+          />
+
+          <ul className="sg-service">
+            {competitions.map((c) => (
+              <li className="sg-service-item" key={`${c.event}-${c.year}`}>
+                <span className="sg-service-year">{c.year}</span>
+                <span className="sg-service-body">
+                  <b>{c.result}</b>
+                  {" · "}
+                  {c.event}
+                  {c.where ? `, ${c.where}` : ""}
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -196,7 +237,7 @@ export default function About() {
       >
         <div className="sg-wrap">
           <SectionHead
-            index="05"
+            index="06"
             id="achievements-h"
             title="Honours & activities"
             lead={achievements.description}

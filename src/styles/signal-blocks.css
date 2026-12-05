@@ -1436,3 +1436,63 @@
 .sg-quotes--revealed {
   margin-top: 2rem;
 }
+
+/* ------------------------------------------------------------
+   PAPER STATUS + SERVICE / COMPETITION LISTS
+   ------------------------------------------------------------ */
+
+.sg-paper-status {
+  color: var(--signal);
+  font-weight: 600;
+}
+
+/* Work still in review reads as pending rather than as a credential. */
+.sg-paper-status--wip {
+  color: var(--text-3);
+  font-weight: 500;
+}
+
+.sg-service {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sg-service-item {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1.25rem;
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--line);
+  align-items: baseline;
+}
+
+.sg-service-item:first-child {
+  border-top: 0;
+}
+
+.sg-service-year {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+}
+
+.sg-service-body {
+  color: var(--text-2);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  max-width: 70ch;
+}
+
+.sg-service-body b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (max-width: 620px) {
+  .sg-service-item {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+}

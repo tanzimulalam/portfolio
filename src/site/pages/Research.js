@@ -6,6 +6,7 @@ import {
   academicProfile,
   authorSelf,
   papers,
+  service,
   publications,
   researchAreas,
 } from "../../portfolio.js";
@@ -122,6 +123,16 @@ export default function Research() {
             {papers.map((paper) => (
               <Reveal as="li" className="sg-paper" key={paper.id}>
                 <p className="sg-paper-meta">
+                  <span
+                    className={`sg-paper-status${
+                      paper.status === "Under review"
+                        ? " sg-paper-status--wip"
+                        : ""
+                    }`}
+                  >
+                    {paper.status}
+                  </span>
+                  <span aria-hidden="true">·</span>
                   <span>{paper.venue}</span>
                   <span aria-hidden="true">·</span>
                   <span>{paper.category}</span>
@@ -146,29 +157,59 @@ export default function Research() {
                   ))}
                 </p>
                 <p className="sg-paper-summary">{paper.summary}</p>
-                <a
-                  className="sg-arrow"
-                  href={paper.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>{paper.ref}</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
+                {paper.url ? (
+                  <a
+                    className="sg-arrow"
+                    href={paper.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>{paper.ref}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                ) : null}
               </Reveal>
             ))}
           </ul>
         </div>
       </section>
 
-      {/* ------------------------------------------------ projects */}
+      {/* ------------------------------------------------ service */}
       <section
-        className="sg-section sg-section--sunk"
-        aria-labelledby="artifacts"
+        className="sg-section sg-section--sunk sg-section--tight"
+        aria-labelledby="service"
       >
         <div className="sg-wrap">
           <SectionHead
             index="05"
+            id="service"
+            title="Service"
+            lead="Programme committees and review work."
+          />
+
+          <ul className="sg-service">
+            {service.map((item) => (
+              <li
+                className="sg-service-item"
+                key={`${item.venue}-${item.year}`}
+              >
+                <span className="sg-service-year">{item.year}</span>
+                <span className="sg-service-body">
+                  <b>{item.role}</b>
+                  {" · "}
+                  {item.venue}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ------------------------------------------------ projects */}
+      <section className="sg-section" aria-labelledby="artifacts">
+        <div className="sg-wrap">
+          <SectionHead
+            index="06"
             id="artifacts"
             title="Projects & artifacts"
             lead="Research prototypes and applied builds."
