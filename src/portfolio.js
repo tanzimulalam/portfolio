@@ -1153,12 +1153,14 @@ const papers = [
     title:
       "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
     authors: ["TA Fahim", "MA Hossain"],
-    venue: "IEEE Transactions",
-    category: "Under review",
-    date: "2026-09-01T00:00:00Z",
-    status: "Under review",
+    venue: "arXiv preprint",
+    category: "cs.AI · under review, IEEE Transactions",
+    date: "2026-11-19T00:00:00Z",
+    status: "Preprint",
+    ref: "arXiv:2611.26717",
+    url: "https://arxiv.org/abs/2611.26717",
     summary:
-      "What can and cannot be checked about a generated threat-intelligence graph. Builds coherence in during synthesis, then asks where validation runs out of road.",
+      "What can and cannot be checked about a generated threat-intelligence graph. Language-model agents propose intents and a deterministic referee resolves them, so a relation is only emitted when the event behind it actually happens. The paper then proves where coherence validation runs out of road.",
   },
   {
     id: "sakura-framework",
