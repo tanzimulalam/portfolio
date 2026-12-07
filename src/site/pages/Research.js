@@ -134,8 +134,12 @@ export default function Research() {
                   </span>
                   <span aria-hidden="true">·</span>
                   <span>{paper.venue}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{paper.category}</span>
+                  {paper.category ? (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <span>{paper.category}</span>
+                    </>
+                  ) : null}
                   {paper.venue.includes(formatYear(paper.date)) ? null : (
                     <>
                       <span aria-hidden="true">·</span>

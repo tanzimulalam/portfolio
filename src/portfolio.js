@@ -146,6 +146,24 @@ const researchAreas = [
 // Home “Latest updates” feed (month + year only); expandable on the landing page.
 const liveFeedUpdates = [
   {
+    date: "Dec 2026",
+    text: "Highest Achievement Holder at the IBM Qiskit Fall Fest 2026.",
+  },
+  {
+    date: "Nov 2026",
+    text:
+      "Posted a preprint to arXiv: “Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation” (arXiv:2611.26717).",
+  },
+  {
+    date: "Nov 2026",
+    text:
+      "“Quantum-Inspired Convolution with Diffusion-Based Minority Augmentation for Network Intrusion Detection” published at IEEE ICCIT 2026, the 28th International Conference on Computer and Information Technology.",
+  },
+  {
+    date: "Nov 2026",
+    text: "Champion at the Interstate Quantum Hackathon 2026.",
+  },
+  {
     date: "Oct 2026",
     text:
       "Posted a preprint to arXiv: “Distributed Quantum-Assisted Robust AoII Minimization in Satellite-Ground Integrated Edge Networks” (arXiv:2610.05651).",
@@ -1129,7 +1147,7 @@ const papers = [
     authors: ["TA Fahim", "MA Hossain"],
     venue: "IEEE ICCIT 2026",
     category: "28th Intl. Conf. on Computer and Information Technology",
-    date: "2026-12-01T00:00:00Z",
+    date: "2026-11-01T00:00:00Z",
     status: "Published",
     summary:
       "Intrusion detection falls over on the attacks you see least. A quantum-inspired convolution paired with diffusion-based augmentation of the minority classes, aimed squarely at that imbalance.",
@@ -1139,7 +1157,7 @@ const papers = [
     title:
       "Distributed Quantum-Assisted Robust AoII Minimization in Satellite-Ground Integrated Edge Networks",
     authors: ["MA Hossain", "TA Fahim", "W Liu", "N Ansari"],
-    venue: "arXiv preprint",
+    venue: "arXiv",
     category: "cs.NI · under review, IEEE Transactions",
     date: "2026-10-05T00:00:00Z",
     status: "Preprint",
@@ -1153,7 +1171,7 @@ const papers = [
     title:
       "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
     authors: ["TA Fahim", "MA Hossain"],
-    venue: "arXiv preprint",
+    venue: "arXiv",
     category: "cs.AI · under review, IEEE Transactions",
     date: "2026-11-19T00:00:00Z",
     status: "Preprint",
@@ -1168,7 +1186,7 @@ const papers = [
       "SAKURA: A Framework for Generating STIX 2.1-Compliant Synthetic Cyber Threat Intelligence Knowledge Graphs with Quality Validation",
     authors: ["TA Fahim", "MA Hossain"],
     venue: "Manuscript",
-    category: "Under review",
+    category: "",
     date: "2026-08-01T00:00:00Z",
     status: "Under review",
     summary:
@@ -1180,7 +1198,7 @@ const papers = [
       "From Instructions to Flight: How Much Harm Gets Through When LLMs Pilot Drones",
     authors: ["S Milu", "TA Fahim", "MA Hossain"],
     venue: "Manuscript",
-    category: "Under review",
+    category: "",
     date: "2026-07-15T00:00:00Z",
     status: "Under review",
     summary:
@@ -1192,7 +1210,7 @@ const papers = [
       "A Passive Software-Radio Ground Station for 433MHz UAV Telemetry by Bandpass Undersampling",
     authors: ["MS Shanto", "TA Fahim", "MA Hossain"],
     venue: "Manuscript",
-    category: "Under review",
+    category: "",
     date: "2026-07-01T00:00:00Z",
     status: "Under review",
     summary:
@@ -1249,7 +1267,7 @@ const memberships = [
 /** Competition results, newest first. */
 const competitions = [
   {
-    result: "1st place",
+    result: "Highest Achievement Holder",
     event: "IBM Qiskit Fall Fest",
     year: "2026",
     where: "",
